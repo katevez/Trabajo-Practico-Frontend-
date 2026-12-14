@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biblioteca El Rincón</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <header>
+        <h1>Biblioteca El Rincón</h1>
+        <p>Encontrá tu próxima historia favorita</p>
+    </header>
+
+    <main>
+
+        <section class="catalogo">
+            <h2>Nuestros libros</h2>
+
+            <div class="filtros">
+                <button onclick="filtrarLibros('Todos')">Todos</button>
+                <button onclick="filtrarLibros('Policiales')">Policiales</button>
+                <button onclick="filtrarLibros('Comedias')">Comedias</button>
+                <button onclick="filtrarLibros('Romanticas')">Románticas</button>
+                <button onclick="filtrarLibros('Accion')">Acción</button>
+            </div>
+
+            <div id="listaLibros" class="libros"></div>
+        </section>
+
+        <section class="compra">
+            <h2>Alquilar o comprar</h2>
+
+            <form id="formulario">
+
+                <label for="nombre">Nombre del cliente:</label>
+                <input type="text" id="nombre" placeholder="Ingresá tu nombre" required>
+
+                <label for="libro">Seleccioná un libro:</label>
+                <select id="libro" required>
+                    <option value="">Elegí un libro</option>
+                </select>
+
+                <label for="operacion">Tipo de operación:</label>
+                <select id="operacion" required>
+                    <option value="">Seleccioná una opción</option>
+                    <option value="Venta">Comprar</option>
+                    <option value="Alquiler">Alquilar</option>
+                </select>
+
+                <div id="diasContainer" class="oculto">
+                    <label for="dias">Cantidad de días:</label>
+                    <input type="number" id="dias" min="1" value="1">
+                </div>
+
+                <button type="submit">Calcular precio</button>
+
+            </form>
+
+            <div id="resultado"></div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Biblioteca El Rincón - Todos los derechos reservados</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
